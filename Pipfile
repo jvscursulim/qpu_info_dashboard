@@ -12,10 +12,11 @@ qiskit-ibm-runtime = "*"
 streamlit = "*"
 st-link-analysis = "*"
 matplotlib = "*"
+qiskit-qasm3-import = "*"
+pylatexenc = "*"
 
 [dev-packages]
 black = "*"
-ipykernel = "*"
 
 [requires]
 python_version = "3.11"
